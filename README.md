@@ -60,7 +60,6 @@ Q: "How do I get my money back?"
 4. **Store the docs:** each record has an id, its vector and the original text as metadata.
 5. **Ask the questions:** embed each one and query Pinecone for the 3 closest docs.
 
-To delete the index when you're done, uncomment the last line: `pc.delete_index(INDEX_NAME)`.
 
 ## Things to try
 
