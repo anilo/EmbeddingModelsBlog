@@ -34,7 +34,7 @@ You need Python 3.9+, a [Cohere API key](https://dashboard.cohere.com/api-keys) 
 
 ```bash
 pip install -r requirements.txt
-export COHERE_API_KEY=your-cohere-key
+export CO_API_KEY=your-cohere-key
 export PINECONE_API_KEY=your-pinecone-key
 python refund_search_demo.py
 ```
